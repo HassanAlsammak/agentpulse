@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentpulse"
+version = "0.1.0"
+description = "Zero-dependency web observability dashboard and REST API for AI agent execution traces and security scan reports."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "HassanAlsammak" }
+]
+keywords = ["ai-agents", "observability", "dashboard", "tracing", "mcp", "evals"]
+
+[project.scripts]
+agentpulse = "agentpulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+agentpulse = ["static/*"]
